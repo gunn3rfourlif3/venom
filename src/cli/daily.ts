@@ -33,6 +33,9 @@ const STEPS: Step[] = [
     optional: true },
   { name: 'news',        script: 'dist/cli/sources-news.js',  args: ['--days', '2'],
     optional: true },
+  // After the news sweep, so Xnith's own mood is current. Optional: a market
+  // feed being down must not stop alerts or the retention purge.
+  { name: 'market',      script: 'dist/cli/market.js', optional: true },
   { name: 'alerts',      script: 'dist/cli/alerts-check.js', optional: true },
   { name: 'retention',   script: 'dist/cli/retention-purge.js', optional: false },
 ];

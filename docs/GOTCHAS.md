@@ -805,3 +805,14 @@ until the cases were not chosen for passing.
 
 `seats:verify-2026` is the real test; the ~170 declared councils are the
 fixture set and no more hand-picked ones should be added.
+
+### G-MARKET · One bad price in a free feed can own a whole model
+Yahoo has the JSE All Share closing at 179.8 on 23 July 2025, between 99 324
+and 99 971, and the rand at 14.86, 16.50 and 15.43 on three days it was near 18.
+The first is a 555-fold return the next day.
+**Fixed:** `quarantine()` marks a jump five times larger than any in the last
+sixty days that is undone straight after. Marked rows stay in `market_bar` with
+the reason.
+**The filter was wrong first.** Measured against a typical day instead of the
+largest, it threw out 12 March 2020, when the S&P really did fall 10%.
+**Lesson:** test a data filter against the worst real days, not only the fake ones.

@@ -1,6 +1,6 @@
 {
   "name": "venom",
-  "version": "0.1.0",
+  "version": "3.0.0",
   "private": true,
   "type": "module",
   "engines": {
@@ -20,6 +20,8 @@
     "sources:instagram": "node --env-file=.env dist/cli/sources-instagram.js",
     "sources:x": "node --env-file=.env dist/cli/sources-x.js",
     "sources:cameras": "node --env-file=.env dist/cli/sources-cameras.js",
+    "market": "node --env-file=.env dist/cli/market.js",
+    "test": "tsc -p tsconfig.json && node --test dist/market/market.test.js",
     "daily": "node --env-file=.env dist/cli/daily.js",
     "retention:purge": "node --env-file=.env dist/cli/retention-purge.js",
     "api": "node --env-file=.env dist/api/server.js",

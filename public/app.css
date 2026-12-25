@@ -133,7 +133,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: 'Instrument Sans', system-ui, sans-serif;
+  font-family: var(--font);
   font-feature-settings: 'ss01';
   letter-spacing: -0.006em;
   font-size: var(--step-1);
@@ -151,7 +151,7 @@ button, input, select { font: inherit; color: inherit; }
 }
 
 .wordmark {
-  font-family: Newsreader, Georgia, serif;
+  font-family: var(--font);
   font-optical-sizing: auto;
   font-weight: 400;
   font-size: var(--step-2);
@@ -183,7 +183,7 @@ button, input, select { font: inherit; color: inherit; }
 .signin-card label { font-size: var(--step--1); color: var(--ink-2); margin-top: 8px; }
 .signin-card input {
   border: 1px solid var(--rule);
-  border-radius: 3px;
+  border-radius: var(--r-control);
   padding: 8px 12px;
   background: var(--surface);
   transition: border-color 120ms ease;
@@ -192,7 +192,7 @@ button, input, select { font: inherit; color: inherit; }
 .signin-card button {
   margin-top: 20px;
   border: 1px solid var(--ink);
-  border-radius: 3px;
+  border-radius: var(--r-control);
   background: var(--ink);
   color: var(--surface);
   padding: 10px 12px;
@@ -226,7 +226,7 @@ button, input, select { font: inherit; color: inherit; }
 
 .who { font-size: var(--step--1); color: var(--ink-3); }
 .signout {
-  border: 1px solid var(--rule); background: none; border-radius: 3px;
+  border: 1px solid var(--rule); background: none; border-radius: var(--r-control);
   padding: 4px 10px; cursor: pointer; font-size: var(--step--1);
   transition: border-color 120ms ease;
 }
@@ -245,7 +245,7 @@ button, input, select { font: inherit; color: inherit; }
 }
 .figure { display: grid; gap: 6px; }
 .figure-value {
-  font-family: Newsreader, Georgia, serif;
+  font-family: var(--font);
   font-optical-sizing: auto;
   font-weight: 300;
   font-size: var(--figure);
@@ -343,7 +343,7 @@ button, input, select { font: inherit; color: inherit; }
 .chip {
   border: 1px solid var(--rule);
   background: var(--surface);
-  border-radius: 3px;
+  border-radius: var(--r-control);
   padding: 4px 8px;
   font-size: var(--step--1);
   cursor: pointer;
@@ -355,7 +355,7 @@ button, input, select { font: inherit; color: inherit; }
 .chip-n { color: var(--ink-3); font-variant-numeric: tabular-nums; }
 .chip.is-on .chip-n { color: var(--ink-3); opacity: .9; }
 .filters select {
-  width: 100%; border: 1px solid var(--rule); border-radius: 3px;
+  width: 100%; border: 1px solid var(--rule); border-radius: var(--r-control);
   padding: 6px 8px; background: var(--surface); font-size: var(--step-0);
 }
 .filter-count { margin: 0; font-size: var(--step--1); color: var(--ink-3); }
@@ -407,7 +407,7 @@ button, input, select { font: inherit; color: inherit; }
 
 .rank { color: var(--ink-3); text-align: right; font-size: var(--step--1); }
 .ward {
-  font-family: 'Spline Sans Mono', ui-monospace, monospace;
+  font-family: var(--label);
   font-size: var(--step-0);
   letter-spacing: -0.02em;
   color: var(--ink-2);
@@ -454,13 +454,13 @@ button, input, select { font: inherit; color: inherit; }
 }
 .dossier-close {
   border: 1px solid var(--rule); background: var(--surface);
-  border-radius: 3px; padding: 4px 12px; cursor: pointer;
+  border-radius: var(--r-control); padding: 4px 12px; cursor: pointer;
   font-size: var(--step--1); float: right;
   transition: border-color 120ms ease;
 }
 .dossier-close:hover { border-color: var(--ink-2); }
 .dossier h2 {
-  font-family: Newsreader, Georgia, serif;
+  font-family: var(--font);
   font-optical-sizing: auto;
   font-weight: 400; font-size: 1.75rem; margin: 0 0 3px;
   letter-spacing: -0.015em;
@@ -474,7 +474,7 @@ button, input, select { font: inherit; color: inherit; }
 .reading {
   margin: 0 0 20px; padding: 12px 12px;
   background: var(--surface-2);
-  border-radius: 3px;
+  border-radius: var(--r-control);
   font-size: var(--step-0);
   line-height: 1.55;
 }
@@ -497,11 +497,11 @@ button, input, select { font: inherit; color: inherit; }
 .search-row { margin-bottom: 20px; }
 .search-row input {
   width: min(28rem, 100%); border: 1px solid var(--rule);
-  border-radius: 3px; padding: 8px 12px; background: var(--surface);
+  border-radius: var(--r-control); padding: 8px 12px; background: var(--surface);
 }
 .card-line {
   background: var(--surface); border: 1px solid var(--rule-hair);
-  border-radius: 3px; padding: 15px 17px; margin-bottom: 8px;
+  border-radius: var(--r-control); padding: 15px 17px; margin-bottom: 8px;
   box-shadow: var(--lift);
 }
 .card-line.is-flagged { border-left: 3px solid var(--flag); }
@@ -566,7 +566,7 @@ button, input, select { font: inherit; color: inherit; }
 .kpi-row {
   display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
   gap: 1px; background: var(--rule-hair);
-  border: 1px solid var(--rule-hair); border-radius: 3px;
+  border: 1px solid var(--rule-hair); border-radius: var(--r-control);
   margin-bottom: 32px; overflow: hidden;
 }
 .kpi { background: var(--surface); padding: 16px 20px; display: grid; gap: 4px; }
@@ -610,7 +610,7 @@ button, input, select { font: inherit; color: inherit; }
 .tip {
   position: fixed; z-index: 20; pointer-events: none;
   background: var(--ink); color: var(--paper);
-  padding: 6px 10px; border-radius: 3px;
+  padding: 6px 10px; border-radius: var(--r-control);
   font-size: var(--step--1); line-height: 1.45;
   box-shadow: 0 2px 10px rgba(0,0,0,.2);
   max-width: 17rem;
@@ -659,7 +659,7 @@ button, input, select { font: inherit; color: inherit; }
 .source-notes  { margin: 0; font-size: var(--step--1); color: var(--ink-3); line-height: 1.5; }
 .source-error  {
   margin: 0; font-size: var(--step--1); color: var(--theirs);
-  font-family: 'Spline Sans Mono', ui-monospace, monospace;
+  font-family: var(--label);
   overflow-wrap: anywhere;
 }
 .source .meta a { color: var(--ink-2); }
@@ -670,7 +670,7 @@ button, input, select { font: inherit; color: inherit; }
 .search input {
   width: 15rem; padding: 4px 26px 4px 8px;
   background: var(--surface-2); color: var(--ink);
-  border: 1px solid var(--rule); border-radius: 3px;
+  border: 1px solid var(--rule); border-radius: var(--r-control);
   font: inherit; font-size: var(--step--1);
 }
 .search input::placeholder { color: var(--ink-3); }
@@ -678,7 +678,7 @@ button, input, select { font: inherit; color: inherit; }
 .search input:focus + .search-key { opacity: 0; }
 .search-key {
   position: absolute; right: 7px; top: 50%; transform: translateY(-50%);
-  font-size: 10px; color: var(--ink-3); border: 1px solid var(--rule);
+  font-size: 11.5px; color: var(--ink-3); border: 1px solid var(--rule);
   border-radius: 2px; padding: 0 4px; pointer-events: none;
 }
 .search-results {
@@ -704,7 +704,7 @@ button, input, select { font: inherit; color: inherit; }
 .search-empty { margin: 0; padding: 12px; font-size: var(--step-0); color: var(--ink-3); }
 
 .theme {
-  background: none; border: 1px solid var(--rule); border-radius: 3px;
+  background: none; border: 1px solid var(--rule); border-radius: var(--r-control);
   color: var(--ink-2); font: inherit; font-size: var(--step--1);
   padding: 4px 8px; cursor: pointer; min-width: 4.6rem;
 }
@@ -722,7 +722,7 @@ button, input, select { font: inherit; color: inherit; }
 .vs-stats { display: flex; flex-wrap: wrap; gap: 0 36px; margin: 12px 0 0; }
 .vs-stat { display: grid; gap: 1px; }
 .vs-n {
-  font-family: Newsreader, Georgia, serif; font-weight: 300;
+  font-family: var(--font); font-weight: 300;
   font-size: var(--step-3); line-height: 1.1;
   font-variant-numeric: tabular-nums lining-nums;
 }
@@ -840,7 +840,7 @@ button, input, select { font: inherit; color: inherit; }
    spread rather than bunching at the top and leaving a hole. */
 .headline { display: grid; gap: 16px; align-content: space-between; }
 .headline-figure {
-  font-family: Newsreader, Georgia, serif; font-weight: 300;
+  font-family: var(--font); font-weight: 300;
   font-size: var(--figure); line-height: .92; letter-spacing: -0.018em;
   font-variant-numeric: tabular-nums lining-nums;
   color: var(--ours);
@@ -850,7 +850,7 @@ button, input, select { font: inherit; color: inherit; }
 
 .subtraction { display: grid; gap: 6px; }
 .sub-bar {
-  display: flex; height: 12px; border-radius: 3px; overflow: hidden;
+  display: flex; height: 12px; border-radius: var(--r-control); overflow: hidden;
   background: var(--surface-2);
 }
 .sub-bar i { display: block; height: 100%; }
@@ -875,7 +875,7 @@ button, input, select { font: inherit; color: inherit; }
 }
 .stat { background: var(--surface); padding: 12px 16px; display: grid; gap: 3px; }
 .stat-value {
-  font-family: Newsreader, Georgia, serif; font-weight: 300;
+  font-family: var(--font); font-weight: 300;
   font-size: var(--step-3); line-height: 1.05;
   font-variant-numeric: tabular-nums lining-nums;
 }
@@ -919,7 +919,7 @@ button, input, select { font: inherit; color: inherit; }
   border-radius: 4px; overflow: hidden;
 }
 .qbar-fill { display: block; height: 100%; background: var(--ours); border-radius: 4px; }
-.qbar-fill.is-warn { background: var(--theirs); }
+.qbar-fill.is-warn { background: var(--st-warn); }
 .qbar-num {
   font-size: var(--step-0); color: var(--ink-2); text-align: right;
   font-variant-numeric: tabular-nums;
@@ -1019,7 +1019,7 @@ button, input, select { font: inherit; color: inherit; }
    accent — green answers exactly one question in this interface. Volume is
    neutral; only a reading past the negative threshold takes the warm colour. */
 .qbar-fill { background: var(--ink-3); }
-.qbar-fill.is-warn { background: var(--theirs); }
+.qbar-fill.is-warn { background: var(--st-warn); }
 .qbar-fill.is-ours { background: var(--ours); }
 
 /* The control panel reads as label, explanation, then the field it belongs
@@ -1047,7 +1047,7 @@ button, input, select { font: inherit; color: inherit; }
 .nothing h3 { margin: 0; font-size: var(--step-1); font-weight: 600; }
 .nothing p { margin: 0; font-size: var(--step-0); color: var(--ink-3); line-height: 1.55; }
 .nothing-cmd {
-  font-family: 'Spline Sans Mono', ui-monospace, monospace;
+  font-family: var(--label);
   font-size: var(--step-0); color: var(--ink);
   background: var(--paper); border: 1px solid var(--rule);
   border-radius: var(--r-control); padding: 6px 12px;
@@ -1106,12 +1106,10 @@ button, input, select { font: inherit; color: inherit; }
    at a quarter the size. Without this they were the same cut scaled, which
    is what makes big serif numbers look thin and small ones look clumsy. */
 .headline-figure {
-  font-variation-settings: 'opsz' 72;
   font-weight: 200;
   letter-spacing: -0.03em;
 }
 .stat-value, .vs-n, .kpi-value {
-  font-variation-settings: 'opsz' 24;
   font-weight: 300;
   letter-spacing: -0.014em;
 }
@@ -1165,7 +1163,7 @@ button, input, select { font: inherit; color: inherit; }
 .is-loading::after {
   content: ''; position: absolute; inset: 0; pointer-events: none;
   background: linear-gradient(100deg,
-    transparent 30%, rgba(67, 217, 163, .055) 50%, transparent 70%);
+    transparent 30%, rgba(167, 139, 250, .06) 50%, transparent 70%);
   background-size: 220% 100%;
   animation: region-sheen 1.3s ease-in-out infinite;
 }
@@ -1223,7 +1221,7 @@ button, input, select { font: inherit; color: inherit; }
   display: flex; align-items: stretch; gap: 0;
   border: 1px solid var(--rule); border-radius: var(--r-panel);
   background: var(--surface); overflow: hidden;
-  font-family: 'Spline Sans Mono', ui-monospace, monospace;
+  font-family: var(--label);
   font-size: var(--step--1);
 }
 .statline > div {
@@ -1232,8 +1230,8 @@ button, input, select { font: inherit; color: inherit; }
 }
 .statline > div:last-child { border-right: 0; margin-left: auto; }
 .statline dt, .statline .k {
-  color: var(--ink-3); text-transform: uppercase; letter-spacing: .08em;
-  font-size: 10px;
+  color: var(--ink-3);
+  font-size: 11.5px;
 }
 .statline .v { color: var(--ink); font-variant-numeric: tabular-nums; }
 .statline .v.is-good { color: var(--st-good); }
@@ -1268,8 +1266,8 @@ button, input, select { font: inherit; color: inherit; }
 }
 .tile .l {
   font-size: var(--step--1); color: var(--ink-2);
-  text-transform: uppercase; letter-spacing: .06em;
-  font-family: 'Spline Sans Mono', ui-monospace, monospace;
+
+  font-family: var(--label);
 }
 /* A tile that is reporting trouble says so with a rule across its top as
    well as a colour, so the alarm survives both colour blindness and a
@@ -1288,8 +1286,8 @@ button, input, select { font: inherit; color: inherit; }
    light theme and no pair of hues at these lightnesses fixes it. */
 .pill {
   display: inline-flex; align-items: center; gap: 4px;
-  font-family: 'Spline Sans Mono', ui-monospace, monospace;
-  font-size: 10px; text-transform: uppercase; letter-spacing: .07em;
+  font-family: var(--label);
+  font-size: 11.5px;
   padding: 3px 8px; border-radius: 999px; white-space: nowrap;
   border: 1px solid transparent;
 }
@@ -1302,16 +1300,16 @@ button, input, select { font: inherit; color: inherit; }
 /* The exception table. Dense, monospace identifiers, tabular figures. */
 .logi-table { width: 100%; border-collapse: collapse; font-size: var(--step-0); }
 .logi-table th {
-  text-align: left; font-size: 10px; letter-spacing: .08em;
-  text-transform: uppercase; color: var(--ink-3); font-weight: 500;
+  text-align: left; font-size: 11.5px;
+color: var(--ink-3); font-weight: 500;
   padding: 0 10px 8px; border-bottom: 1px solid var(--rule);
-  font-family: 'Spline Sans Mono', ui-monospace, monospace;
+  font-family: var(--label);
   position: sticky; top: 0; background: var(--surface); z-index: 1;
 }
 .logi-table td { padding: 8px 10px; border-bottom: 1px solid var(--rule-hair); vertical-align: top; }
 .logi-table tbody tr:hover { background: var(--surface-2); }
 .logi-table .id {
-  font-family: 'Spline Sans Mono', ui-monospace, monospace;
+  font-family: var(--label);
   color: var(--ours); font-size: var(--step--1);
 }
 .logi-table .num { text-align: right; font-variant-numeric: tabular-nums; }
@@ -1326,7 +1324,7 @@ button, input, select { font: inherit; color: inherit; }
 /* Intake — the paste fallback. */
 .intake textarea {
   width: 100%; min-height: 150px; resize: vertical;
-  font-family: 'Spline Sans Mono', ui-monospace, monospace;
+  font-family: var(--label);
   font-size: var(--step-0); line-height: 1.6;
   background: var(--surface-2); color: var(--ink);
   border: 1px solid var(--rule); border-radius: var(--r-control); padding: 12px 12px;
@@ -1336,7 +1334,7 @@ button, input, select { font: inherit; color: inherit; }
   padding: 6px 10px; border-bottom: 1px solid var(--rule-hair); font-size: var(--step-0); }
 .parse-row.is-error { background: color-mix(in srgb, var(--st-bad) 9%, transparent); }
 .parse-row .ln {
-  font-family: 'Spline Sans Mono', ui-monospace, monospace;
+  font-family: var(--label);
   color: var(--ink-3); font-size: var(--step--1);
 }
 .parse-row .why { color: var(--st-bad); font-size: var(--step--1); }
@@ -1367,9 +1365,9 @@ button, input, select { font: inherit; color: inherit; }
   .logi-table tr.needs-watch  { border-left: 3px solid var(--st-warn); }
   .logi-table td { border: 0; padding: 2px 0; }
   .logi-table td[data-k]::before {
-    content: attr(data-k) " "; color: var(--ink-3); font-size: 10px;
-    text-transform: uppercase; letter-spacing: .07em;
-    font-family: 'Spline Sans Mono', ui-monospace, monospace;
+    content: attr(data-k) " "; color: var(--ink-3); font-size: 11.5px;
+
+    font-family: var(--label);
   }
   .logi-table .num { text-align: left; }
   .tile { padding: 12px 10px; }
@@ -1378,45 +1376,45 @@ button, input, select { font: inherit; color: inherit; }
 /* ── Command shell: the parts of the agreed layout the rail did not have ── */
 
 .wordmark .ver {
-  font-family: 'Spline Sans Mono', ui-monospace, monospace;
+  font-family: var(--label);
   font-style: normal; font-size: 11px; color: var(--ours);
-  letter-spacing: .04em; margin-left: 4px; vertical-align: 2px;
+margin-left: 4px; vertical-align: 2px;
 }
 
 /* Section labels and panel titles in the technical face. This is what makes
    the skin read as an instrument rather than a report. */
 .rail-group, .viz-title, .page-head h1, .statline, .tile .l, .logi-table th {
-  font-family: 'Spline Sans Mono', ui-monospace, monospace;
+  font-family: var(--label);
 }
-.rail-group { text-transform: uppercase; letter-spacing: .1em; font-size: 10px; }
-.page-head h1 { text-transform: uppercase; letter-spacing: .06em; }
-.viz-title { text-transform: uppercase; letter-spacing: .05em; font-size: var(--step-0); }
+.rail-group {font-size: 11.5px; }
+.page-head h1 {}
+.viz-title {font-size: var(--step-0); }
 
 /* Rail footer: scope, size, where the register came from. Standing context
    that should never need a click. */
 .rail-stats {
   margin: auto 0 10px; padding: 10px 0 0; border-top: 1px solid var(--rule-hair);
-  font-family: 'Spline Sans Mono', ui-monospace, monospace; font-size: 10px;
+  font-family: var(--label); font-size: 11.5px;
 }
 .rail-stats > div { display: flex; justify-content: space-between; gap: 8px; padding: 3px 0; }
-.rail-stats dt { color: var(--ink-3); text-transform: uppercase; letter-spacing: .07em; }
+.rail-stats dt { color: var(--ink-3);}
 .rail-stats dd { margin: 0; color: var(--ink-2); font-variant-numeric: tabular-nums; }
 
 /* System block in the top bar. */
 .sysblock {
   display: flex; flex-direction: column; gap: 1px; padding: 4px 12px 4px 0;
   border-right: 1px solid var(--rule); margin-right: 12px;
-  font-family: 'Spline Sans Mono', ui-monospace, monospace; font-size: 10px;
+  font-family: var(--label); font-size: 11.5px;
 }
-.sysblock .k { color: var(--ink-3); text-transform: uppercase; letter-spacing: .08em; }
-.sysblock .v { color: var(--ink-2); text-transform: uppercase; letter-spacing: .04em; }
+.sysblock .k { color: var(--ink-3);}
+.sysblock .v { color: var(--ink-2);}
 
 /* Filter segments. The current one is stated by weight and a rule beneath
    it, not by colour alone. */
 .seg { display: flex; gap: 2px; flex-wrap: wrap; }
 .seg button {
-  font-family: 'Spline Sans Mono', ui-monospace, monospace;
-  font-size: 10px; text-transform: uppercase; letter-spacing: .06em;
+  font-family: var(--label);
+  font-size: 11.5px;
   padding: 4px 10px; border: 1px solid var(--rule); border-radius: var(--r-control);
   background: var(--surface); color: var(--ink-2); cursor: pointer;
 }
@@ -1453,7 +1451,7 @@ button, input, select { font: inherit; color: inherit; }
   @media (prefers-reduced-motion: reduce) { .rail { transition: none } }
   .railtoggle {
     position: fixed; top: 8px; left: 8px; z-index: 61;
-    font-family: 'Spline Sans Mono', ui-monospace, monospace; font-size: 11px;
+    font-family: var(--label); font-size: 11px;
     padding: 6px 12px; border-radius: var(--r-control);
     border: 1px solid var(--rule); background: var(--surface); color: var(--ink);
   }
@@ -1499,12 +1497,12 @@ button, input, select { font: inherit; color: inherit; }
      having both drew two parallel hairlines that read as a mistake. */
 }
 .silence-item .sa {
-  font: 500 .82rem/1.3 'Instrument Sans', system-ui, sans-serif;
+  font: 500 .82rem/1.3 var(--font);
   color: var(--ink);
   overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
 }
 .silence-item .sb {
-  font: 400 .76rem/1.3 'Spline Sans Mono', ui-monospace, monospace;
+  font: 400 .76rem/1.3 var(--label);
   color: var(--ink-2);
   font-variant-numeric: tabular-nums;
 }
@@ -1538,8 +1536,8 @@ button, input, select { font: inherit; color: inherit; }
   flex: 0 0 26px;
   border-radius: 6px;
   background: var(--ours);
-  color: #14140a;
-  font: 700 .95rem/1 'Spline Sans Mono', ui-monospace, monospace;
+  color: #120a26;
+  font: 700 .95rem/1 var(--label);
   letter-spacing: 0;
 }
 
@@ -1602,7 +1600,7 @@ button, input, select { font: inherit; color: inherit; }
   #lg-tiles { grid-template-columns: repeat(3, 1fr); gap: 8px; }
   #lg-tiles .tile { padding: 10px 6px; }
   #lg-tiles .tile .n { font-size: 1.5rem; }
-  #lg-tiles .tile .l { font-size: .62rem; letter-spacing: .04em; }
+  #lg-tiles .tile .l { font-size: .7rem;}
 
   /* --- the ingest strip scrolls sideways instead of stacking into a wall */
   #lg-statline { display: flex; overflow-x: auto; gap: 0; scrollbar-width: none; }
@@ -1676,8 +1674,8 @@ button, input, select { font: inherit; color: inherit; }
 }
 .alert-item:last-child { border-bottom: 0; }
 .alert-item .ak {
-  font: 500 .68rem/1 'Spline Sans Mono', ui-monospace, monospace;
-  letter-spacing: .06em; text-transform: uppercase;
+  font: 500 .68rem/1 var(--label);
+
   padding: 4px 6px; border-radius: 4px;
   white-space: nowrap;
 }
@@ -1685,7 +1683,7 @@ button, input, select { font: inherit; color: inherit; }
 .alert-item.is-warn    .ak { background: rgba(251, 146, 60, .16); color: var(--st-warn); }
 .alert-item .ab { color: var(--ink); }
 .alert-item .at {
-  font: 400 .76rem/1 'Spline Sans Mono', ui-monospace, monospace;
+  font: 400 .76rem/1 var(--label);
   color: var(--ink-3); white-space: nowrap;
 }
 .alert-item .ack { padding: 4px 10px; font-size: var(--step--1); }
@@ -1732,7 +1730,7 @@ button, input, select { font: inherit; color: inherit; }
   border-radius: var(--r-control);
   background: var(--paper);
   color: var(--ink);
-  font-family: 'Spline Sans Mono', ui-monospace, monospace;
+  font-family: var(--label);
   font-size: var(--step-0);
   line-height: 1.6;
 }
@@ -1777,7 +1775,7 @@ button, input, select { font: inherit; color: inherit; }
   width: 100%; padding: 6px 8px; font-size: var(--step-0);
   background: var(--paper); color: var(--ink);
   border: 1px solid var(--rule); border-radius: var(--r-control);
-  font-family: 'Spline Sans Mono', ui-monospace, monospace;
+  font-family: var(--label);
 }
 .sl-votes input:focus { outline: none; border-color: var(--ours); }
 /* A locked party name on pass 2 is given by the first pass, not typed. It
@@ -1791,7 +1789,7 @@ button, input, select { font: inherit; color: inherit; }
   display: block; width: 100%; margin-top: 4px; padding: 8px 10px;
   background: var(--paper); color: var(--ink); font-size: var(--step-0);
   border: 1px solid var(--rule); border-radius: var(--r-control);
-  font-family: 'Spline Sans Mono', ui-monospace, monospace;
+  font-family: var(--label);
 }
 .sl-check { margin-top: 10px; }
 .sl-check.is-ok  { color: var(--st-good); }
@@ -1820,7 +1818,7 @@ button, input, select { font: inherit; color: inherit; }
   resize: vertical; padding: 10px 12px; margin-top: 4px;
   border: 1px solid var(--rule); border-radius: var(--r-control);
   background: var(--paper); color: var(--ink);
-  font-family: 'Spline Sans Mono', ui-monospace, monospace;
+  font-family: var(--label);
   font-size: var(--step-0); line-height: 1.6;
 }
 #ht-paste:focus { outline: none; border-color: var(--ours); }
@@ -1845,9 +1843,9 @@ button, input, select { font: inherit; color: inherit; }
 :root { --ticker-h: 34px; }
 .ticker-label {
   flex: none; align-self: stretch; display: flex; align-items: center;
-  padding: 0 12px; background: var(--ours); color: #1a1500;
-  font-family: 'Spline Sans Mono', ui-monospace, monospace;
-  font-weight: 600; letter-spacing: .1em; font-size: 10px;
+  padding: 0 12px; background: var(--ours); color: #120a26;
+  font-family: var(--label);
+  font-weight: 600;font-size: 11.5px;
 }
 .ticker-window { flex: 1; min-width: 0; overflow-x: auto; scrollbar-width: none; }
 .ticker-window::-webkit-scrollbar { display: none; }
@@ -1861,7 +1859,7 @@ button, input, select { font: inherit; color: inherit; }
 
 .ticker-item { display: inline-flex; align-items: center; gap: 6px; color: var(--ink-2); }
 .ticker-item b { color: var(--ink); font-weight: 600; }
-.ticker-item .dir { font-family: 'Spline Sans Mono', ui-monospace, monospace; font-size: 11px; }
+.ticker-item .dir { font-family: var(--label); font-size: 11px; }
 .ticker-item .dir.up   { color: var(--st-warn); }
 .ticker-item .dir.new  { color: var(--ours); }
 .ticker-item .dir.down { color: var(--st-good); }
@@ -1887,34 +1885,34 @@ body:has(.ticker:not([hidden])) .stage { padding-bottom: var(--ticker-h); }
   display: flex; flex-wrap: wrap; align-items: center;
   gap: 10px 12px; margin: 12px 0 10px;
 }
-.rd-controls label { font-size: 12px; color: var(--ink-muted, #9aa0a6); }
+.rd-controls label { font-size: 12px; color: var(--ink-3); }
 .rd-controls select { min-width: 160px; }
 .rd-modes { display: flex; gap: 0; }
 .rd-mode {
-  background: transparent; color: var(--ink-muted, #9aa0a6);
-  border: 1px solid var(--line, #2a2a2a); padding: 6px 12px;
+  background: transparent; color: var(--ink-3);
+  border: 1px solid var(--rule); padding: 6px 12px;
   font: inherit; font-size: 13px; cursor: pointer;
 }
 .rd-mode:first-child { border-radius: 4px 0 0 4px; }
 .rd-mode:last-child { border-radius: 0 4px 4px 0; border-left: 0; }
 .rd-mode.is-on {
-  background: var(--accent, #f0b429); color: #16161a; border-color: var(--accent, #f0b429);
+  background: var(--ours); color: #16161a; border-color: var(--ours);
 }
 .rd-stats { display: flex; flex-wrap: wrap; gap: 10px; margin: 10px 0 12px; }
 .rd-stat {
-  border: 1px solid var(--line, #2a2a2a); border-radius: 6px;
+  border: 1px solid var(--rule); border-radius: 6px;
   padding: 10px 12px; min-width: 110px;
 }
 .rd-stat b { display: block; font-size: 22px; font-variant-numeric: tabular-nums; }
-.rd-stat span { font-size: 11px; color: var(--ink-muted, #9aa0a6); text-transform: uppercase; letter-spacing: .04em; }
-.rd-stat-warn b { color: var(--accent, #f0b429); }
+.rd-stat span { font-size: 11px; color: var(--ink-3);}
+.rd-stat-warn b { color: var(--ours); }
 .rd-canvas-wrap {
-  border: 1px solid var(--line, #2a2a2a); border-radius: 8px;
+  border: 1px solid var(--rule); border-radius: 8px;
   background: rgba(255,255,255,.015); padding: 4px; overflow: hidden;
 }
 #rd-canvas { display: block; width: 100%; }
 .rd-legend { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 12px 0 6px; }
-.rd-key { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--ink-muted, #9aa0a6); }
+.rd-key { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--ink-3); }
 .rd-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
 .rd-dot-hollow { border: 1px solid #5a5a5a; background: transparent; }
 
@@ -1925,22 +1923,22 @@ body:has(.ticker:not([hidden])) .stage { padding-bottom: var(--ticker-h); }
 }
 
 /* ---- Register completeness panel -------------------------------- */
-.rc-panel { margin: 22px 0 6px; border-top: 1px solid var(--line, #2a2a2a); padding-top: 20px; }
-.rc-title { font-size: 14px; letter-spacing: .06em; text-transform: uppercase; margin: 0 0 4px; }
-.rc-sub { font-size: 12px; color: var(--ink-muted, #9aa0a6); margin: 0 0 12px; max-width: 70ch; }
+.rc-panel { margin: 22px 0 6px; border-top: 1px solid var(--rule); padding-top: 20px; }
+.rc-title { font-size: 14px;margin: 0 0 4px; }
+.rc-sub { font-size: 12px; color: var(--ink-3); margin: 0 0 12px; max-width: 70ch; }
 .rc-rows { display: flex; flex-direction: column; gap: 6px; }
 .rc-row {
   display: grid; grid-template-columns: 130px 1fr 64px 76px auto;
   align-items: center; gap: 12px; font-size: 12px;
 }
-.rc-prov { color: var(--ink, #e8e8e8); }
+.rc-prov { color: var(--ink); }
 .rc-bar { height: 7px; border-radius: 4px; background: rgba(255,255,255,.07); overflow: hidden; }
 .rc-bar i { display: block; height: 100%; background: #22c55e; border-radius: 4px; }
-.rc-incomplete .rc-bar i { background: var(--accent, #f0b429); }
+.rc-incomplete .rc-bar i { background: var(--ours); }
 .rc-unverified .rc-bar i { background: #3b82f6; }
-.rc-num, .rc-rate { font-variant-numeric: tabular-nums; color: var(--ink-muted, #9aa0a6); text-align: right; }
-.rc-state { color: var(--ink-muted, #9aa0a6); text-transform: uppercase; letter-spacing: .04em; font-size: 11px; }
-.rc-incomplete .rc-state { color: var(--accent, #f0b429); }
+.rc-num, .rc-rate { font-variant-numeric: tabular-nums; color: var(--ink-3); text-align: right; }
+.rc-state { color: var(--ink-3);font-size: 11px; }
+.rc-incomplete .rc-state { color: var(--ours); }
 
 @media (max-width: 680px) {
   .rc-row { grid-template-columns: 96px 1fr 54px; row-gap: 2px; }
@@ -1951,24 +1949,24 @@ body:has(.ticker:not([hidden])) .stage { padding-bottom: var(--ticker-h); }
 /* ---- Readiness map: status palette over a dark road basemap ----- */
 
 .rd-map-wrap {
-  border: 1px solid var(--line, #2a2a2a); border-radius: 8px;
-  overflow: hidden; background: #0b0d0b;
+  border: 1px solid var(--rule); border-radius: 8px;
+  overflow: hidden; background: #0b0c12;
 }
-#rd-map { width: 100%; height: 540px; background: #0b0d0b; }
+#rd-map { width: 100%; height: 540px; background: #0b0c12; }
 canvas.rd-overlay { position: absolute; pointer-events: none; z-index: 400; }
 
 /* Leaflet's own chrome, restyled to match the dashboard rather than sitting
    on it as a white box. */
 #rd-map .leaflet-control-attribution {
-  background: rgba(11,13,11,.82); color: #8a8f8a; font-size: 10px;
+  background: rgba(11,12,18,.82); color: #8a8f8a; font-size: 11.5px;
   border-top-left-radius: 4px;
 }
 #rd-map .leaflet-control-attribution a { color: var(--ours); }
 #rd-map .leaflet-bar a {
-  background: #151815; color: #e8e8e8; border-bottom-color: #2a2a2a;
+  background: #15171f; color: #e8e8e8; border-bottom-color: #2a2a2a;
 }
-#rd-map .leaflet-bar a:hover { background: #1f241f; }
-#rd-map .leaflet-bar a.leaflet-disabled { background: #111311; color: #4a4a4a; }
+#rd-map .leaflet-bar a:hover { background: #20232e; }
+#rd-map .leaflet-bar a.leaflet-disabled { background: #111319; color: #4a4a4a; }
 
 .rd-mode.is-on { background: var(--ours); color: var(--paper); border-color: var(--ours); }
 .rc-bar i { background: var(--st-good); }
@@ -2394,10 +2392,10 @@ canvas.rd-overlay { position: absolute; pointer-events: none; z-index: 400; }
 
 /* Version sits with the theme control, not with the logo. */
 .rail-foot .ver {
-  font-family: 'Spline Sans Mono', ui-monospace, monospace;
+  font-family: var(--label);
   font-size: var(--step--1);
   color: var(--ink-3);
-  letter-spacing: .04em;
+
   padding-left: 2px;
 }
 
@@ -2432,7 +2430,7 @@ body:has(.ticker:not([hidden])) .rail {
 .heat-crumbs { display: flex; align-items: center; gap: var(--s-hair);
                margin-bottom: var(--s-sect); flex-wrap: wrap; }
 .crumb { background: none; border: 0; color: var(--ours); cursor: pointer;
-         font: inherit; padding: 2px 4px; border-radius: 3px; }
+         font: inherit; padding: 2px 4px; border-radius: var(--r-control); }
 .crumb:hover { background: var(--surface-2); }
 .crumb:last-child { color: var(--ink); cursor: default; }
 .crumb-sep { color: var(--ink-3); }
@@ -2440,7 +2438,7 @@ body:has(.ticker:not([hidden])) .rail {
 .heat-legend { display: flex; align-items: center; gap: var(--s-sect);
                flex-wrap: wrap; margin-top: var(--s-sect);
                font-size: var(--step--1); color: var(--ink-2); }
-.hl-title { color: var(--ink-3); text-transform: uppercase; letter-spacing: .06em; }
+.hl-title { color: var(--ink-3);}
 .hl-step { display: inline-flex; align-items: center; gap: 6px; }
 .hl-step i { width: 14px; height: 14px; border-radius: 50%; display: inline-block; }
 .hl-none i  { background: transparent; border: 1.5px solid var(--ink-3); }
@@ -2452,7 +2450,7 @@ body:has(.ticker:not([hidden])) .rail {
 .hc-name { font-size: var(--step-0); }
 .hc-tag { color: var(--st-warn); font-style: normal; font-size: var(--step--1); }
 .hc-bar { background: var(--surface-2); height: 7px; border-radius: 4px; overflow: hidden; }
-.hc-bar i { display: block; height: 100%; background: var(--seq-6, #e6b800); }
+.hc-bar i { display: block; height: 100%; background: var(--ours); }
 .hc-row.is-synth .hc-bar i { background: repeating-linear-gradient(
     45deg, var(--st-warn) 0 3px, transparent 3px 6px); }
 .hc-n { text-align: right; font-variant-numeric: tabular-nums; color: var(--ink-2); }
@@ -2494,7 +2492,7 @@ body:has(.ticker:not([hidden])) .rail {
 .hemi-total { fill: var(--ink); font-size: 30px; font-weight: 600;
               font-variant-numeric: tabular-nums; }
 .hemi-sub { fill: var(--ink-3); font-size: 12px;
-            text-transform: uppercase; letter-spacing: .08em; }
+}
 
 .seat-legend { display: flex; flex-wrap: wrap; gap: var(--s-sect);
                justify-content: center; margin-bottom: var(--s-hair); }
@@ -2509,9 +2507,9 @@ body:has(.ticker:not([hidden])) .rail {
 .seat-fixture h4 { margin: 0; display: flex; align-items: center;
                    gap: var(--s-sect); }
 .sv-pass { color: var(--st-good); font-size: var(--step--1);
-           text-transform: uppercase; letter-spacing: .06em; }
+}
 .sv-fail { color: var(--st-bad); font-size: var(--step--1);
-           text-transform: uppercase; letter-spacing: .06em; }
+}
 
 /* A council that cannot be projected says why, in the space the chart
    would have occupied. An empty hemicycle and a hemicycle of zeros look
@@ -2635,7 +2633,7 @@ body:has(.ticker:not([hidden])) .rail {
 .pulse-sections:empty { margin-top: 0; }
 .ps { border-top: 1px solid var(--rule); padding-top: var(--s-sect); }
 .ps h4 { margin: 0 0 var(--s-hair); font-size: var(--step-0);
-         color: var(--ink-2); text-transform: uppercase; letter-spacing: .06em; }
+         color: var(--ink-2);}
 .ps p { margin: 2px 0; font-size: var(--step-0); }
 
 /* Province bars. The bar is the comparison; the count beside it is the
@@ -2742,8 +2740,7 @@ body:has(.ticker:not([hidden])) .rail {
 .cm-anchor-label {
   grid-area: label;
   font-size: var(--step--1);
-  text-transform: uppercase;
-  letter-spacing: .06em;
+
   color: var(--ink-2);
 }
 .cm-anchor code {
@@ -2851,7 +2848,7 @@ body:has(.ticker:not([hidden])) .rail {
   color: var(--ink);
   background: var(--surface-2);
   padding: 2px 6px;
-  border-radius: 3px;
+  border-radius: var(--r-control);
 }
 .cm-chainlink { color: var(--ink-3); }
 .cm-chainlink code { color: var(--ink-2); background: none; padding: 0; }
@@ -2986,3 +2983,37 @@ body:has(.ticker:not([hidden])) .rail {
    everywhere else. */
 .pane > .clockbar,
 .pane > .readybar { margin: 0; }
+
+/* ------------------------------------------------- autofilled fields
+ *
+ * Chrome paints its own background and text colour into an autofilled
+ * input and ignores the rule above, so on the dark sign-in card the
+ * fields came back olive with near-black text - the first thing anyone
+ * sees of this app, looking broken before they have typed anything.
+ *
+ * There is no property that turns that off. The inset box-shadow is the
+ * standard way through it: a shadow is painted over the browser's
+ * background, and a spread wide enough to cover the field hides it
+ * completely. -webkit-text-fill-color is likewise the only thing that
+ * moves autofilled text, since `color` is overridden too.
+ *
+ * The absurd transition delay is the other half of the trick: Chrome
+ * animates its background in on fill, and a transition that never
+ * completes means the animation never arrives.
+ */
+.signin-card input:-webkit-autofill,
+.signin-card input:-webkit-autofill:hover,
+.signin-card input:-webkit-autofill:focus,
+.signin-card input:-webkit-autofill:active {
+  -webkit-text-fill-color: var(--ink);
+  -webkit-box-shadow: 0 0 0 100px var(--surface) inset;
+          box-shadow: 0 0 0 100px var(--surface) inset;
+  caret-color: var(--ink);
+  border-color: var(--rule);
+  transition: background-color 100000s ease-in-out 0s;
+}
+
+/* The input never set a text colour, so it relied on inheritance. That
+   held, but it meant the one element a person types into had no colour
+   of its own - and the autofill rule above has to name one anyway. */
+.signin-card input { color: var(--ink); }

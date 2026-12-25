@@ -1,4 +1,6 @@
-/* Venom ward ledger.
+import { initMarket, loadMarket, redrawMarket } from './market.js';
+
+/* Xnith ward ledger.
    No build step and no framework: the API is read-only and the page is a
    few hundred lines, so a bundler would be more machinery than the job. */
 
@@ -862,7 +864,7 @@ async function loadHealth() {
    Named rather than inline so the label below can test against it. */
 const WARD_LIMIT = 6000;
 
-const VIEWS = ['logistics', 'slips', 'overview', 'wards', 'sentiment', 'decisions',
+const VIEWS = ['logistics', 'slips', 'overview', 'wards', 'market', 'sentiment', 'decisions',
                'heat', 'seats', 'commitments', 'readiness', 'briefing', 'float',
                'health', 'settings'];
 
@@ -1262,12 +1264,16 @@ function showView(view) {
   document.querySelectorAll('.views button').forEach((b) =>
     b.classList.toggle('is-current', b.dataset.view === view));
   for (const name of VIEWS) $(`view-${name}`).hidden = name !== view;
+  document.querySelectorAll('#tabbar button').forEach((b) =>
+    b.classList.toggle('on', b.dataset.tab === view));
+  document.querySelector('.stage').scrollTop = 0;
 
 
   loadTicker();
   if (view === 'logistics') loadLogistics();
   if (view === 'slips') loadSlips();
   if (view === 'overview') { loadOverview(); loadPulse(); }
+  if (view === 'market') loadMarket();
   if (view === 'sentiment') { loadSentiment(); loadHashtags(); }
   if (view === 'decisions') loadDecisions();
   if (view === 'float') loadFloat();
@@ -1367,7 +1373,7 @@ async function loadBriefing() {
     } catch { /* the list still renders, just without the live counts */ }
 
     $('bf-clock').innerHTML = k.election_date
-      ? `<span><b>${num(k.days_to_election)}</b> days to polling day &middot; ${fmtDay(k.election_date)}</span>`
+      ? `<span><b>${num(Math.abs(k.days_to_election))}</b> days ${k.days_to_election < 0 ? 'since' : 'to'} polling day &middot; ${fmtDay(k.election_date)}</span>`
         + (k.next_drill ? `<span><b>${num(k.days_to_drill)}</b> days to the capture drill &middot; ${fmtDay(k.next_drill)}</span>` : '')
       : '';
 
@@ -1696,7 +1702,7 @@ async function loadOverview() {
   /* Two colours on these bars need a key, or the reader invents one. */
   $('ov-issues-note').textContent = (data.sentiment?.synthetic
     ? 'synthetic data' : `${num(data.sentiment?.mentions ?? 0)} mentions`)
-    + ' \u00b7 gold = taken badly';
+    + ' \u00b7 amber = taken badly';
   $('ov-issues').innerHTML = issues.length ? issues.map((i) => `
     <div class="qbar">
       <span class="qbar-label">${esc(i.category)}</span>
@@ -3212,6 +3218,7 @@ $('theme').addEventListener('click', () => {
      and `.hidden` on null throws, which would have taken out the theme
      toggle the first time anyone pressed it with the new screen shipped. */
   if (!$('view-heat').hidden) heatDraw();
+  redrawMarket();
 });
 
 matchMedia('(prefers-color-scheme: light)').addEventListener('change', () => {
@@ -3349,6 +3356,8 @@ function connectLive() {
 }
 
 /* ------------------------------------------------------------ start */
+
+initMarket({ api, showTip, hideTip });
 
 async function start() {
   $('who').textContent = `${state.user.display_name ?? state.user.user_id}, ${state.user.role}`;
@@ -3861,22 +3870,27 @@ async function logiFile() {
 /* The rail is a drawer below 760px. Closing on navigation matters: tapping
    a view and being left staring at the menu you just used is the most
    common phone-nav fault there is. */
+const setMenuExpanded = (open) =>
+  document.querySelector('#tabbar [data-tab="menu"]')?.setAttribute('aria-expanded', String(open));
 document.addEventListener('click', (e) => {
   const rail = $('rail');
   if (!rail) return;
-  if (e.target.closest('#railtoggle')) {
-    const open = rail.classList.toggle('is-open');
-    $('railtoggle')?.setAttribute('aria-expanded', String(open));
+  const tab = e.target.closest('#tabbar button');
+  if (tab) {
+    const open = tab.dataset.tab === 'menu' && !rail.classList.contains('is-open');
+    rail.classList.toggle('is-open', open);
+    setMenuExpanded(open);
+    if (tab.dataset.tab !== 'menu') showView(tab.dataset.tab);
     return;
   }
   if (e.target.closest('.views button[data-view]')) {
     rail.classList.remove('is-open');
-    $('railtoggle')?.setAttribute('aria-expanded', 'false');
+    setMenuExpanded(false);
     return;
   }
   if (rail.classList.contains('is-open') && !e.target.closest('#rail')) {
     rail.classList.remove('is-open');
-    $('railtoggle')?.setAttribute('aria-expanded', 'false');
+    setMenuExpanded(false);
   }
 });
 document.addEventListener('keydown', (e) => {

@@ -140,6 +140,17 @@ Promotion never writes campaign-entered columns — `zone`,
 `candidate_status`, the `m1`-`m5` capacity fields, and everything reported at
 a station. An ingest run must not erase what the organisers reported.
 
+## Market signal
+
+`npm run market` compares ten years of South African news tone with the JSE,
+the rand and Bitcoin, and publishes a likely range where a model has earned it.
+Results, method and limits: `docs/MARKET-SIGNAL.md`. `npm test` runs its tests.
+
+## Look and feel
+
+`public/suite.css` is the design shared with Wallee: type, colours, cards,
+controls and the phone tab bar. Each product sets only its accent.
+
 ## Status
 
 Schema, ten views and the extract: written, running, verified against a

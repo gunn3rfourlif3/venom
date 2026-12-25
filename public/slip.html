@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Xnith — Result slips</title>
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
 <meta name="robots" content="noindex, nofollow">
 <!--
   The marshal's capture page.
@@ -21,20 +21,20 @@
 -->
 <style>
   :root {
-    --paper: #0a0a0d;
-    --surface: #15151b;
-    --rule: #2a2a33;
-    --ink: #f2f2f5;
-    --ink-2: #a0a0ad;
-    --ours: #f5c518;
+    --paper: #07080c;
+    --surface: #0e0f14;
+    --rule: rgba(255,255,255,.12);
+    --ink: #eceef4;
+    --ink-2: #a3a9bb;
+    --ours: #a78bfa;
     --done: #34d399;
-    --warn: #fb923c;
-    --r: 10px;
+    --warn: #fbbf24;
+    --r: 14px;
   }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html, body { margin: 0; background: var(--paper); color: var(--ink); }
   body {
-    font: 16px/1.5 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    font: 16px/1.5 Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
     padding: 16px 16px calc(32px + env(safe-area-inset-bottom));
     max-width: 560px; margin: 0 auto;
     /* 16px is the smallest size iOS will not zoom on focus. Below it, tapping
@@ -65,7 +65,7 @@
     display: block; width: 100%; min-height: 52px;
     font-size: 1rem; font-weight: 600; font-family: inherit;
     border: 0; border-radius: var(--r); cursor: pointer;
-    background: var(--ours); color: #1a1500;
+    background: var(--ours); color: #120a26;
   }
   .btn[disabled] { opacity: .5; }
   .btn-ghost { background: transparent; color: var(--ink-2); border: 1px solid var(--rule); }
@@ -92,7 +92,7 @@
   .pill.done { color: var(--done); }
   .shoot {
     min-height: 50px; font-size: .9375rem; font-weight: 600;
-    border: 0; border-radius: var(--r); background: var(--ours); color: #1a1500;
+    border: 0; border-radius: var(--r); background: var(--ours); color: #120a26;
     font-family: inherit; cursor: pointer;
   }
   .shoot.is-done { background: transparent; color: var(--done); border: 1px solid var(--done); }
